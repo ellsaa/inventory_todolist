@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1776129529,
+        "namatugas": "Balapan ",
+        "deskripsi": "Balapan liar",
+        "foto": "https://cdn.pixabay.com/photo/2015/09/08/21/02/superbike-930715_1280.jpg",
+        "kategori": "Lainnya",
+        "status": "Selesai"
+    },
+    {
+        "id": 1776131882,
+        "namatugas": "Menulis",
+        "deskripsi": "menulis tugas yang diberikan oleh guru",
+        "foto": "https://cdn.pixabay.com/photo/2016/03/27/20/55/arm-1284248_1280.jpg",
+        "kategori": "Sekolah",
+        "status": "Selesai"
+    },
+    {
+        "id": 1776132021,
+        "namatugas": "Melukis",
+        "deskripsi": "Tugas melukis yang diberikan oleh guru disekolah dan dikerjakan dirumah",
+        "foto": "https://cdn.pixabay.com/photo/2016/02/19/10/59/art-1209519_1280.jpg",
+        "kategori": "Sekolah",
+        "status": "BelumSelesai"
+    },
+    {
+        "id": 1776132120,
+        "namatugas": "Naik Perahu",
+        "deskripsi": "naik perahu menyusuri sungai yang indah",
+        "foto": "https://cdn.pixabay.com/photo/2018/08/30/19/49/canoe-3643113_1280.jpg",
+        "kategori": "Lainnya",
+        "status": "BelumSelesai"
+    },
+    {
+        "id": 1776132180,
+        "namatugas": "Belanja ",
+        "deskripsi": "belanja bulanan untuk stok dirumah",
+        "foto": "https://cdn.pixabay.com/photo/2023/10/02/09/49/ai-generated-8288875_1280.jpg",
+        "kategori": "Pribadi",
+        "status": "Selesai"
+    },
+    {
+        "id": 1776132822,
+        "namatugas": "Bersepeda",
+        "deskripsi": "bersepeda disore hari",
+        "foto": "https://cdn.pixabay.com/photo/2013/11/26/20/19/people-218843_1280.jpg",
+        "kategori": "Pribadi",
+        "status": "BelumSelesai"
+    }
+]
